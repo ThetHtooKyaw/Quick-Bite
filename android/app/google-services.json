@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026868942587",
+    "project_id": "food-deliverys2025",
+    "storage_bucket": "food-deliverys2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026868942587:android:8ce3676dd33761269d025e",
+        "android_client_info": {
+          "package_name": "com.tonyapps.food_delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD21_FzZFuNJVT9BifYsDyoQeK-OP-7-3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
